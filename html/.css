@@ -1,0 +1,95 @@
+body {
+  margin: 0;
+  background-color: #0e0e0e;
+  color: #e0e0e0;
+  font-family: 'Segoe UI', sans-serif;
+  line-height: 1.6;
+}
+
+header {
+  text-align: center;
+  background: linear-gradient(90deg, #1a1a1a, #2b2b2b);
+  padding: 30px 10px;
+  border-bottom: 2px solid #a00000;
+}
+
+h1 {
+  color: #ff2e2e;
+  margin: 0;
+}
+
+.subtitle {
+  color: #ccc;
+  font-style: italic;
+}
+
+.cover {
+  display: flex;
+  justify-content: center;
+  margin: 30px 0;
+}
+
+.cover img {
+  max-width: 90%;
+  border: 2px solid #a00000;
+  border-radius: 5px;
+  box-shadow: 0 0 20px rgba(160, 0, 0, 0.5);
+}
+
+.tags {
+  background: #1a1a1a;
+  border-left: 4px solid #a00000;
+  margin: 20px auto;
+  padding: 15px 25px;
+  max-width: 800px;
+}
+
+.tags h2 {
+  color: #ff3333;
+}
+
+.tags ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.tags li {
+  background: #2a2a2a;
+  padding: 5px 10px;
+  border-radius: 4px;
+  border: 1px solid #a00000;
+  color: #e0e0e0;
+  font-size: 0.9em;
+}
+
+.fanfic {
+  max-width: 800px;
+  margin: 30px auto;
+  background: #131313;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 0 15px rgba(255, 0, 0, 0.15);
+}
+
+.fanfic h2 {
+  color: #ff2e2e;
+  text-align: center;
+  border-bottom: 1px solid #a00000;
+  padding-bottom: 10px;
+}
+
+.text p {
+  margin: 15px 0;
+  white-space: pre-line;
+}
+
+footer {
+  text-align: center;
+  font-size: 0.9em;
+  color: #777;
+  padding: 20px;
+  border-top: 1px solid #2a2a2a;
+}
